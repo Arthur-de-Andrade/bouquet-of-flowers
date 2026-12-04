@@ -38,23 +38,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3177295275662229" />
-      <entry key="MS500" value="2.810780605883905" />
-      <entry key="S2" value="6.1110615950550535" />
-      <entry key="S5" value="8.90651141622763" />
-      <entry key="S10" value="10.589362074678094" />
-      <entry key="S30" value="12.415098990812563" />
-      <entry key="S60" value="17.101392506680366" />
-      <entry key="M2" value="37.975278613236" />
-      <entry key="M5" value="92.69760048409624" />
-      <entry key="M10" value="132.52032420752593" />
-      <entry key="M15" value="150.1020743567664" />
-      <entry key="M30" value="170.44235951116556" />
-      <entry key="H1" value="181.78735007391253" />
-      <entry key="H2" value="187.78097402506697" />
-      <entry key="H4" value="190.86176227627186" />
-      <entry key="D1" value="193.4729232800017" />
-      <entry key="W1" value="193.9246038316355" />
+      <entry key="MS100" value="1.38739094092792" />
+      <entry key="MS500" value="2.8243692053420633" />
+      <entry key="S2" value="5.010778938272262" />
+      <entry key="S5" value="6.463721686622809" />
+      <entry key="S10" value="7.158503199219205" />
+      <entry key="S30" value="8.455639606950328" />
+      <entry key="S60" value="14.590340708076683" />
+      <entry key="M2" value="30.287446019870014" />
+      <entry key="M5" value="75.47793371198823" />
+      <entry key="M10" value="130.66917584302698" />
+      <entry key="M15" value="163.1053324036821" />
+      <entry key="M30" value="207.55717412144287" />
+      <entry key="H1" value="235.76947226478367" />
+      <entry key="H2" value="251.70142240906642" />
+      <entry key="H4" value="260.17231621843945" />
+      <entry key="D1" value="267.5032720317014" />
+      <entry key="W1" value="268.78554958318415" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -76,23 +76,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2834592995057472" />
-      <entry key="MS500" value="2.7889484210317383" />
-      <entry key="S2" value="6.0933604597205875" />
-      <entry key="S5" value="8.895467084064686" />
-      <entry key="S10" value="10.58270051985384" />
-      <entry key="S30" value="12.412476148322554" />
-      <entry key="S60" value="17.09927827113012" />
-      <entry key="M2" value="37.97154415722367" />
-      <entry key="M5" value="92.69272034196773" />
-      <entry key="M10" value="132.51656214021023" />
-      <entry key="M15" value="150.09916871153277" />
-      <entry key="M30" value="170.44067430214636" />
-      <entry key="H1" value="181.7864421875375" />
-      <entry key="H2" value="187.78050277649774" />
-      <entry key="H4" value="190.86152219668017" />
-      <entry key="D1" value="193.47288263671527" />
-      <entry key="W1" value="193.92459800987436" />
+      <entry key="MS100" value="1.302955445347631" />
+      <entry key="MS500" value="2.7963685671459158" />
+      <entry key="S2" value="4.998338121776924" />
+      <entry key="S5" value="6.45719442207143" />
+      <entry key="S10" value="7.154866356039159" />
+      <entry key="S30" value="8.454196230590558" />
+      <entry key="S60" value="14.589068614059322" />
+      <entry key="M2" value="30.286016033410444" />
+      <entry key="M5" value="75.47568096542727" />
+      <entry key="M10" value="130.6666416222876" />
+      <entry key="M15" value="163.10304195737157" />
+      <entry key="M30" value="207.55560091213974" />
+      <entry key="H1" value="235.76854640201665" />
+      <entry key="H2" value="251.7009196941389" />
+      <entry key="H4" value="260.1720542246815" />
+      <entry key="D1" value="267.50322682669145" />
+      <entry key="W1" value="268.7855430867914" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -129,7 +129,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feat/sua-alteracao&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Bouquet-of-flowers&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/arthur/Downloads/lily-main&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
