@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5761224c-8045-4c5c-8f7e-8f77dfbe7659" name="Changes" comment="" />
+    <list default="true" id="5761224c-8045-4c5c-8f7e-8f77dfbe7659" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,29 +17,44 @@
       <entry key="_/home/arthur/Downloads/lily-main" value="3N1FNzaB7bwjOmSJSBdKZaLkSgo" />
     </persistenceIdMap>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Arthur-Andrade-Antharys&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Arthur-de-Andrade/bouquet-of-flowers.git&quot;,
+    &quot;accountId&quot;: &quot;03324b3f-e29b-46ac-8654-2e2815cc9bce&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.350689852069833" />
-      <entry key="MS500" value="6.318476855780953" />
-      <entry key="S2" value="7.769763229176343" />
-      <entry key="S5" value="9.792729370154028" />
-      <entry key="S10" value="15.246548218069277" />
-      <entry key="S30" value="40.7475329184648" />
-      <entry key="S60" value="69.50652726239984" />
-      <entry key="M2" value="102.24725679130806" />
-      <entry key="M5" value="136.62899711582958" />
-      <entry key="M10" value="152.32575099468949" />
-      <entry key="M15" value="158.1867592644563" />
-      <entry key="M30" value="164.4023591332693" />
-      <entry key="H1" value="167.65161267261394" />
-      <entry key="H2" value="169.31317925733848" />
-      <entry key="H4" value="170.15340286322024" />
-      <entry key="D1" value="170.8584552976457" />
-      <entry key="W1" value="170.97976839213823" />
+      <entry key="MS100" value="1.3177295275662229" />
+      <entry key="MS500" value="2.810780605883905" />
+      <entry key="S2" value="6.1110615950550535" />
+      <entry key="S5" value="8.90651141622763" />
+      <entry key="S10" value="10.589362074678094" />
+      <entry key="S30" value="12.415098990812563" />
+      <entry key="S60" value="17.101392506680366" />
+      <entry key="M2" value="37.975278613236" />
+      <entry key="M5" value="92.69760048409624" />
+      <entry key="M10" value="132.52032420752593" />
+      <entry key="M15" value="150.1020743567664" />
+      <entry key="M30" value="170.44235951116556" />
+      <entry key="H1" value="181.78735007391253" />
+      <entry key="H2" value="187.78097402506697" />
+      <entry key="H4" value="190.86176227627186" />
+      <entry key="D1" value="193.4729232800017" />
+      <entry key="W1" value="193.9246038316355" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -59,29 +76,29 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.251000871503379" />
-      <entry key="MS500" value="6.270219073500294" />
-      <entry key="S2" value="7.753885291449579" />
-      <entry key="S5" value="9.783946786654989" />
-      <entry key="S10" value="15.239140206564453" />
-      <entry key="S30" value="40.736794218668834" />
-      <entry key="S60" value="69.49196701716097" />
-      <entry key="M2" value="102.2335166696735" />
-      <entry key="M5" value="136.62062734314978" />
-      <entry key="M10" value="152.32090486581302" />
-      <entry key="M15" value="158.18336409338178" />
-      <entry key="M30" value="164.40057448503146" />
-      <entry key="H1" value="167.65069762262704" />
-      <entry key="H2" value="169.31271592623577" />
-      <entry key="H4" value="170.15316973026236" />
-      <entry key="D1" value="170.85841623698434" />
-      <entry key="W1" value="170.97976280700146" />
+      <entry key="MS100" value="1.2834592995057472" />
+      <entry key="MS500" value="2.7889484210317383" />
+      <entry key="S2" value="6.0933604597205875" />
+      <entry key="S5" value="8.895467084064686" />
+      <entry key="S10" value="10.58270051985384" />
+      <entry key="S30" value="12.412476148322554" />
+      <entry key="S60" value="17.09927827113012" />
+      <entry key="M2" value="37.97154415722367" />
+      <entry key="M5" value="92.69272034196773" />
+      <entry key="M10" value="132.51656214021023" />
+      <entry key="M15" value="150.09916871153277" />
+      <entry key="M30" value="170.44067430214636" />
+      <entry key="H1" value="181.7864421875375" />
+      <entry key="H2" value="187.78050277649774" />
+      <entry key="H4" value="190.86152219668017" />
+      <entry key="D1" value="193.47288263671527" />
+      <entry key="W1" value="193.92459800987436" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3N1F8SuBYcJEFYoLPSNomUHXVk9" />
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
@@ -105,22 +122,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/arthur/Downloads/lily-main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feat/sua-alteracao&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/arthur/Downloads/lily-main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
