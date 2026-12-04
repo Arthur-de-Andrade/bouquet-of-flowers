@@ -8,12 +8,15 @@ No build step, dependencies, or package manager are required. Open `lily.html` i
 
 ## Controls
 
-- Move the pointer to gently change the viewing angle.
-- Press **Space** to pause or resume the animation.
+- you can use the pointer to rotate the flowers
 - Resize the browser window to adjust the canvas.
 
 The scene is generated in the page with a fixed random seed, so its geometry is repeatable between loads.
 
-## Creator
+## Original Creator
 
 Instagram: [@art.diaryy._](https://www.instagram.com/art.diaryy._/)
+
+## Contributor
+
+Instagram: @arthurandradec  [https://www.instagram.com/arthurandradec?bqrl=aXY3NTV3YnZqcm9z&utm_source=qr]
